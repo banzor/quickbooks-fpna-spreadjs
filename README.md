@@ -1,4 +1,4 @@
-# Northline FP&A workspace
+# Stonewell FP&A workspace
 
 **[Open the live demo →](https://banzor.github.io/quickbooks-fpna-spreadjs/)**
 

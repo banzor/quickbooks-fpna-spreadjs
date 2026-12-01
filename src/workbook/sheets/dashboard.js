@@ -17,7 +17,7 @@ export function pnlTable(sheet,row){
 }
 export function buildDashboard(sheet){
   base(sheet,{rows:59});
-  heading(sheet,'A clearer view of your business.','September 2026 · available sample activity · USD','NORTHLINE LANDSCAPING / MONTHLY OVERVIEW');
+  heading(sheet,'A clearer view of your business.','September 2026 · available sample activity · USD','STONEWELL LANDSCAPING / MONTHLY OVERVIEW');
   text(sheet,6,1,2,25,"='Executive Summary'!B7",{wordWrap:true,backColor:'#eaf5f2',foreColor:'#32635c',font:'13px Arial'});
   const cards=[['Revenue','revenue',1,'B'],['Gross profit','gross',6,'D'],['Operating expenses','opex',11,'E'],['Operating result','operating',16,'F']];
   for(const [label,key,c,trend] of cards){
